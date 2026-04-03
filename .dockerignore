@@ -13,3 +13,4 @@ build
 .eslintignore
 .prettierignore
 README.md
+nginx
